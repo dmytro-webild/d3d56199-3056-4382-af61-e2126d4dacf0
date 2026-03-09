@@ -97,7 +97,7 @@ export default function HomePage() {
       <div id="featured" data-section="featured">
         <ProductCardOne
           title="Featured Materials"
-          description="Trending and top-rated educational resources curated for you. Browse our most popular slides, presentations, and academic materials."
+          description="Trending and top-rated educational resources. Hand-picked slides, presentations, and academic materials verified by our community."
           tag="Top Rated"
           tagIcon={Star}
           products={[
