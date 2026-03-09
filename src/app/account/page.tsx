@@ -85,13 +85,13 @@ export default function AccountPage() {
           features={[
             {
               id: 1,
-              title: "My Downloads",              description: "Access all materials you have downloaded. View download history, ratings, and reviews. Quickly find previously purchased resources.",              imageSrc: "/placeholders/placeholder1.webp"},
+              title: "My Downloads",              description: "Access all materials you have downloaded. View download history, ratings, and reviews. Quickly find previously purchased resources.",              imageSrc: "/placeholders/placeholder1.webp?_wi=1"},
             {
               id: 2,
-              title: "Purchase History",              description: "Review all your transactions, receipts, and spending. Track your purchases over time and manage payment methods securely.",              imageSrc: "/placeholders/placeholder1.webp"},
+              title: "Purchase History",              description: "Review all your transactions, receipts, and spending. Track your purchases over time and manage payment methods securely.",              imageSrc: "/placeholders/placeholder1.webp?_wi=2"},
             {
               id: 3,
-              title: "My Materials",              description: "Manage materials you have uploaded. View earnings, ratings, and download statistics for each of your uploaded resources.",              imageSrc: "/placeholders/placeholder1.webp"},
+              title: "My Materials",              description: "Manage materials you have uploaded. View earnings, ratings, and download statistics for each of your uploaded resources.",              imageSrc: "/placeholders/placeholder1.webp?_wi=3"},
           ]}
           animationType="blur-reveal"
           textboxLayout="default"
