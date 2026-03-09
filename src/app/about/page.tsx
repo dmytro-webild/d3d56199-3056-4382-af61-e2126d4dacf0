@@ -18,14 +18,11 @@ export default function AboutPage() {
   ];
 
   const navButton = {
-    text: "Upload Material",
-    href: "/upload",
-  };
+    text: "Upload Material",    href: "/upload"};
 
   const footerColumns = [
     {
-      title: "Platform",
-      items: [
+      title: "Platform",      items: [
         { label: "Home", href: "/" },
         { label: "Materials Library", href: "/materials" },
         { label: "Categories", href: "/categories" },
@@ -33,8 +30,7 @@ export default function AboutPage() {
       ],
     },
     {
-      title: "Account",
-      items: [
+      title: "Account",      items: [
         { label: "My Account", href: "/account" },
         { label: "My Downloads", href: "/account/downloads" },
         { label: "Purchases", href: "/account/purchases" },
@@ -42,8 +38,7 @@ export default function AboutPage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About Us", href: "/about" },
         { label: "Contact", href: "/contact" },
         { label: "Blog", href: "/blog" },
@@ -51,8 +46,7 @@ export default function AboutPage() {
       ],
     },
     {
-      title: "Legal",
-      items: [
+      title: "Legal",      items: [
         { label: "Privacy Policy", href: "#" },
         { label: "Terms of Service", href: "#" },
         { label: "Cookie Policy", href: "#" },
@@ -91,22 +85,13 @@ export default function AboutPage() {
           features={[
             {
               id: 1,
-              title: "Quality Assurance",
-              description: "Every material on our platform is reviewed and rated by our community. We maintain high standards to ensure only quality educational content reaches students.",
-              imageSrc: "/placeholders/placeholder1.webp?_wi=4",
-            },
+              title: "Quality Assurance",              description: "Every material on our platform is reviewed and rated by our community. We maintain high standards to ensure only quality educational content reaches students.",              imageSrc: "/placeholders/placeholder1.webp"},
             {
               id: 2,
-              title: "Fair Compensation",
-              description: "Teachers and content creators are fairly compensated for their work. Transparent pricing and instant payments ensure educators are valued for their contributions.",
-              imageSrc: "/placeholders/placeholder1.webp?_wi=5",
-            },
+              title: "Fair Compensation",              description: "Teachers and content creators are fairly compensated for their work. Transparent pricing and instant payments ensure educators are valued for their contributions.",              imageSrc: "/placeholders/placeholder1.webp"},
             {
               id: 3,
-              title: "Secure Platform",
-              description: "Your transactions, personal data, and intellectual property are protected with enterprise-grade encryption and security measures.",
-              imageSrc: "/placeholders/placeholder1.webp?_wi=6",
-            },
+              title: "Secure Platform",              description: "Your transactions, personal data, and intellectual property are protected with enterprise-grade encryption and security measures.",              imageSrc: "/placeholders/placeholder1.webp"},
           ]}
           animationType="blur-reveal"
           textboxLayout="default"
@@ -120,32 +105,16 @@ export default function AboutPage() {
           description="The principles that guide everything we do at EduShare and define our commitment to our community."
           metrics={[
             {
-              id: "1",
-              value: "100",
-              title: "%",
-              description: "Community-driven platform decisions and feedback",
-              icon: Heart,
+              id: "1",              value: "100",              title: "%",              description: "Community-driven platform decisions and feedback",              icon: Heart,
             },
             {
-              id: "2",
-              value: "24",
-              title: "Hour",
-              description: "Support response time for all inquiries",
-              icon: Zap,
+              id: "2",              value: "24",              title: "Hour",              description: "Support response time for all inquiries",              icon: Zap,
             },
             {
-              id: "3",
-              value: "99.9",
-              title: "%",
-              description: "Platform uptime and reliability guarantee",
-              icon: Globe,
+              id: "3",              value: "99.9",              title: "%",              description: "Platform uptime and reliability guarantee",              icon: Globe,
             },
             {
-              id: "4",
-              value: "AES",
-              title: "256",
-              description: "Military-grade encryption for all data",
-              icon: Lock,
+              id: "4",              value: "AES",              title: "256",              description: "Military-grade encryption for all data",              icon: Lock,
             },
           ]}
           gridVariant="uniform-all-items-equal"
@@ -163,7 +132,7 @@ export default function AboutPage() {
             { text: "Get Started Today", href: "/materials" },
             { text: "Share Your Materials", href: "/upload" },
           ]}
-          background={{ variant: "circleGradient" }}
+          background={{ variant: "plain" }}
           useInvertedBackground={false}
         />
       </div>
