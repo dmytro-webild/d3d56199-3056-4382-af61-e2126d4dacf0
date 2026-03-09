@@ -90,7 +90,7 @@ export default function HomePage() {
             { text: "Upload Material", href: "/upload" },
           ]}
           layoutOrder="default"
-          imageSrc="http://img.b2bpic.net/free-photo/tablet-books-arrangement_23-2149765756.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/tablet-books-arrangement_23-2149765756.jpg?_wi=1"
           imageAlt="Modern educational marketplace platform interface"
           mediaAnimation="slide-up"
           frameStyle="browser"
@@ -109,21 +109,21 @@ export default function HomePage() {
               id: "1",
               name: "Advanced Biology Slides 2025",
               price: "2,500 сум",
-              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg?_wi=1",
               imageAlt: "Advanced Biology presentation slides",
             },
             {
               id: "2",
               name: "Business Strategy Presentation",
               price: "3,000 сум",
-              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg?_wi=1",
               imageAlt: "Business strategy presentation materials",
             },
             {
               id: "3",
               name: "Complete Economics Coursework",
               price: "4,500 сум",
-              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg?_wi=1",
               imageAlt: "Economics coursework complete package",
             },
           ]}
@@ -145,25 +145,25 @@ export default function HomePage() {
               id: 1,
               title: "Slides & Presentations",
               description: "Professional presentation slides and lecture materials from expert educators. Covers diverse subjects and education levels.",
-              imageSrc: "http://img.b2bpic.net/free-vector/back-school-objects_23-2147501391.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/back-school-objects_23-2147501391.jpg?_wi=1",
             },
             {
               id: 2,
               title: "Course Works",
               description: "Comprehensive coursework assignments, projects, and study guides. Perfect reference materials for academic success.",
-              imageSrc: "http://img.b2bpic.net/free-vector/set-back-school-cards-flat-style_23-2147847363.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/set-back-school-cards-flat-style_23-2147847363.jpg?_wi=1",
             },
             {
               id: 3,
               title: "Presentations",
               description: "Business and academic presentations with professional designs. Ready-to-use templates and completed materials.",
-              imageSrc: "http://img.b2bpic.net/free-vector/online-education-infographics_1284-6999.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/online-education-infographics_1284-6999.jpg?_wi=1",
             },
             {
               id: 4,
               title: "Diploma Works",
               description: "Thesis and diploma project examples, research papers, and academic writing samples for higher education.",
-              imageSrc: "http://img.b2bpic.net/free-vector/modern-education-concept-with-flat-design_23-2147915761.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/modern-education-concept-with-flat-design_23-2147915761.jpg?_wi=1",
             },
           ]}
           animationType="blur-reveal"
