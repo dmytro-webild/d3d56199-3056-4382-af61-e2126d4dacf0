@@ -18,14 +18,11 @@ export default function AccountPage() {
   ];
 
   const navButton = {
-    text: "Upload Material",
-    href: "/upload",
-  };
+    text: "Upload Material",    href: "/upload"};
 
   const footerColumns = [
     {
-      title: "Platform",
-      items: [
+      title: "Platform",      items: [
         { label: "Home", href: "/" },
         { label: "Materials Library", href: "/materials" },
         { label: "Categories", href: "/categories" },
@@ -33,8 +30,7 @@ export default function AccountPage() {
       ],
     },
     {
-      title: "Account",
-      items: [
+      title: "Account",      items: [
         { label: "My Account", href: "/account" },
         { label: "My Downloads", href: "/account/downloads" },
         { label: "Purchases", href: "/account/purchases" },
@@ -42,8 +38,7 @@ export default function AccountPage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About Us", href: "/about" },
         { label: "Contact", href: "/contact" },
         { label: "Blog", href: "/blog" },
@@ -51,8 +46,7 @@ export default function AccountPage() {
       ],
     },
     {
-      title: "Legal",
-      items: [
+      title: "Legal",      items: [
         { label: "Privacy Policy", href: "#" },
         { label: "Terms of Service", href: "#" },
         { label: "Cookie Policy", href: "#" },
@@ -91,22 +85,13 @@ export default function AccountPage() {
           features={[
             {
               id: 1,
-              title: "My Downloads",
-              description: "Access all materials you have downloaded. View download history, ratings, and reviews. Quickly find previously purchased resources.",
-              imageSrc: "/placeholders/placeholder1.webp?_wi=1",
-            },
+              title: "My Downloads",              description: "Access all materials you have downloaded. View download history, ratings, and reviews. Quickly find previously purchased resources.",              imageSrc: "/placeholders/placeholder1.webp"},
             {
               id: 2,
-              title: "Purchase History",
-              description: "Review all your transactions, receipts, and spending. Track your purchases over time and manage payment methods securely.",
-              imageSrc: "/placeholders/placeholder1.webp?_wi=2",
-            },
+              title: "Purchase History",              description: "Review all your transactions, receipts, and spending. Track your purchases over time and manage payment methods securely.",              imageSrc: "/placeholders/placeholder1.webp"},
             {
               id: 3,
-              title: "My Materials",
-              description: "Manage materials you have uploaded. View earnings, ratings, and download statistics for each of your uploaded resources.",
-              imageSrc: "/placeholders/placeholder1.webp?_wi=3",
-            },
+              title: "My Materials",              description: "Manage materials you have uploaded. View earnings, ratings, and download statistics for each of your uploaded resources.",              imageSrc: "/placeholders/placeholder1.webp"},
           ]}
           animationType="blur-reveal"
           textboxLayout="default"
@@ -120,32 +105,16 @@ export default function AccountPage() {
           description="Track your activity and engagement on the EduShare platform at a glance."
           metrics={[
             {
-              id: "1",
-              value: "24",
-              title: "Downloads",
-              description: "Materials downloaded by you",
-              icon: Download,
+              id: "1",              value: "24",              title: "Downloads",              description: "Materials downloaded by you",              icon: Download,
             },
             {
-              id: "2",
-              value: "12",
-              title: "Purchases",
-              description: "Total materials purchased",
-              icon: ShoppingBag,
+              id: "2",              value: "12",              title: "Purchases",              description: "Total materials purchased",              icon: ShoppingBag,
             },
             {
-              id: "3",
-              value: "8",
-              title: "Uploads",
-              description: "Materials you have shared",
-              icon: FileText,
+              id: "3",              value: "8",              title: "Uploads",              description: "Materials you have shared",              icon: FileText,
             },
             {
-              id: "4",
-              value: "4.9",
-              title: "Rating",
-              description: "Your average seller rating",
-              icon: Settings,
+              id: "4",              value: "4.9",              title: "Rating",              description: "Your average seller rating",              icon: Settings,
             },
           ]}
           gridVariant="uniform-all-items-equal"
@@ -163,7 +132,7 @@ export default function AccountPage() {
             { text: "Upload New Material", href: "/upload" },
             { text: "Browse More Materials", href: "/materials" },
           ]}
-          background={{ variant: "circleGradient" }}
+          background={{ variant: "plain" }}
           useInvertedBackground={false}
         />
       </div>

@@ -35,9 +35,7 @@ export default function UploadPage() {
           navItems={navItems}
           brandName="EduShare"
           button={{
-            text: "Upload Material",
-            href: "/upload",
-          }}
+            text: "Upload Material",            href: "/upload"}}
           animateOnLoad={true}
         />
       </div>
@@ -46,26 +44,11 @@ export default function UploadPage() {
         <ProductCardOne
           products={[
             {
-              id: "1",
-              name: "Advanced Biology Slides 2025",
-              price: "2,500 сум",
-              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg?_wi=3",
-              imageAlt: "Advanced Biology presentation slides",
-            },
+              id: "1",              name: "Advanced Biology Slides 2025",              price: "2,500 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg",              imageAlt: "Advanced Biology presentation slides"},
             {
-              id: "2",
-              name: "Business Strategy Presentation",
-              price: "3,000 сум",
-              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg?_wi=3",
-              imageAlt: "Business strategy presentation materials",
-            },
+              id: "2",              name: "Business Strategy Presentation",              price: "3,000 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg",              imageAlt: "Business strategy presentation materials"},
             {
-              id: "3",
-              name: "Complete Economics Coursework",
-              price: "4,500 сум",
-              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg?_wi=3",
-              imageAlt: "Economics coursework complete package",
-            },
+              id: "3",              name: "Complete Economics Coursework",              price: "4,500 сум",              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg",              imageAlt: "Economics coursework complete package"},
           ]}
           title="Featured Materials"
           description="Trending and top-rated educational resources curated for you. Browse our most popular slides, presentations, and academic materials."
@@ -82,32 +65,16 @@ export default function UploadPage() {
         <MetricCardOne
           metrics={[
             {
-              id: "1",
-              value: "50000",
-              title: "Materials",
-              description: "Comprehensive collection of quality educational resources",
-              icon: BookOpen,
+              id: "1",              value: "50000",              title: "Materials",              description: "Comprehensive collection of quality educational resources",              icon: BookOpen,
             },
             {
-              id: "2",
-              value: "25000",
-              title: "Active Users",
-              description: "Students and teachers using our platform daily",
-              icon: Users,
+              id: "2",              value: "25000",              title: "Active Users",              description: "Students and teachers using our platform daily",              icon: Users,
             },
             {
-              id: "3",
-              value: "4.8",
-              title: "Rating",
-              description: "Average platform satisfaction from user reviews",
-              icon: Star,
+              id: "3",              value: "4.8",              title: "Rating",              description: "Average platform satisfaction from user reviews",              icon: Star,
             },
             {
-              id: "4",
-              value: "99",
-              title: "% Secure",
-              description: "Encrypted payments and protected user data",
-              icon: Shield,
+              id: "4",              value: "99",              title: "% Secure",              description: "Encrypted payments and protected user data",              icon: Shield,
             },
           ]}
           gridVariant="uniform-all-items-equal"
@@ -127,17 +94,12 @@ export default function UploadPage() {
           animationType="entrance-slide"
           buttons={[
             {
-              text: "Start Exploring",
-              href: "/materials",
-            },
+              text: "Start Exploring",              href: "/materials"},
             {
-              text: "Become Creator",
-              href: "/upload",
-            },
+              text: "Become Creator",              href: "/upload"},
           ]}
           background={{
-            variant: "circleGradient",
-          }}
+            variant: "plain"}}
           useInvertedBackground={false}
         />
       </div>
@@ -146,87 +108,51 @@ export default function UploadPage() {
         <FooterSimple
           columns={[
             {
-              title: "Platform",
-              items: [
+              title: "Platform",              items: [
                 {
-                  label: "Home",
-                  href: "/",
-                },
+                  label: "Home",                  href: "/"},
                 {
-                  label: "Materials Library",
-                  href: "/materials",
-                },
+                  label: "Materials Library",                  href: "/materials"},
                 {
-                  label: "Categories",
-                  href: "/categories",
-                },
+                  label: "Categories",                  href: "/categories"},
                 {
-                  label: "Upload Material",
-                  href: "/upload",
-                },
+                  label: "Upload Material",                  href: "/upload"},
               ],
             },
             {
-              title: "Account",
-              items: [
+              title: "Account",              items: [
                 {
-                  label: "My Account",
-                  href: "/account",
-                },
+                  label: "My Account",                  href: "/account"},
                 {
-                  label: "My Downloads",
-                  href: "/account/downloads",
-                },
+                  label: "My Downloads",                  href: "/account/downloads"},
                 {
-                  label: "Purchases",
-                  href: "/account/purchases",
-                },
+                  label: "Purchases",                  href: "/account/purchases"},
                 {
-                  label: "My Materials",
-                  href: "/account/materials",
-                },
+                  label: "My Materials",                  href: "/account/materials"},
               ],
             },
             {
-              title: "Company",
-              items: [
+              title: "Company",              items: [
                 {
-                  label: "About Us",
-                  href: "/about",
-                },
+                  label: "About Us",                  href: "/about"},
                 {
-                  label: "Contact",
-                  href: "/contact",
-                },
+                  label: "Contact",                  href: "/contact"},
                 {
-                  label: "Blog",
-                  href: "/blog",
-                },
+                  label: "Blog",                  href: "/blog"},
                 {
-                  label: "FAQ",
-                  href: "/faq",
-                },
+                  label: "FAQ",                  href: "/faq"},
               ],
             },
             {
-              title: "Legal",
-              items: [
+              title: "Legal",              items: [
                 {
-                  label: "Privacy Policy",
-                  href: "#",
-                },
+                  label: "Privacy Policy",                  href: "#"},
                 {
-                  label: "Terms of Service",
-                  href: "#",
-                },
+                  label: "Terms of Service",                  href: "#"},
                 {
-                  label: "Cookie Policy",
-                  href: "#",
-                },
+                  label: "Cookie Policy",                  href: "#"},
                 {
-                  label: "Support",
-                  href: "/support",
-                },
+                  label: "Support",                  href: "/support"},
               ],
             },
           ]}
