@@ -44,11 +44,11 @@ export default function UploadPage() {
         <ProductCardOne
           products={[
             {
-              id: "1",              name: "Advanced Biology Slides 2025",              price: "2,500 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg",              imageAlt: "Advanced Biology presentation slides"},
+              id: "1",              name: "Advanced Biology Slides 2025",              price: "2,500 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg?_wi=3",              imageAlt: "Advanced Biology presentation slides"},
             {
-              id: "2",              name: "Business Strategy Presentation",              price: "3,000 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg",              imageAlt: "Business strategy presentation materials"},
+              id: "2",              name: "Business Strategy Presentation",              price: "3,000 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg?_wi=3",              imageAlt: "Business strategy presentation materials"},
             {
-              id: "3",              name: "Complete Economics Coursework",              price: "4,500 сум",              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg",              imageAlt: "Economics coursework complete package"},
+              id: "3",              name: "Complete Economics Coursework",              price: "4,500 сум",              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg?_wi=3",              imageAlt: "Economics coursework complete package"},
           ]}
           title="Featured Materials"
           description="Trending and top-rated educational resources curated for you. Browse our most popular slides, presentations, and academic materials."
