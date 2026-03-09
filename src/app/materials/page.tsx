@@ -48,17 +48,17 @@ export default function MaterialsPage() {
           tagIcon={Star}
           products={[
             {
-              id: "1",              name: "Advanced Mathematics Lectures",              price: "3,500 сум",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-books-arrangement_23-2149765756.jpg",              imageAlt: "Mathematics lecture materials"},
+              id: "1",              name: "Advanced Mathematics Lectures",              price: "3,500 сум",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-books-arrangement_23-2149765756.jpg?_wi=2",              imageAlt: "Mathematics lecture materials"},
             {
-              id: "2",              name: "Physics Lab Experiments Guide",              price: "2,800 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg",              imageAlt: "Physics experiments guide"},
+              id: "2",              name: "Physics Lab Experiments Guide",              price: "2,800 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-english-lessons-kids-youtube-channel-art_23-2149252646.jpg?_wi=2",              imageAlt: "Physics experiments guide"},
             {
-              id: "3",              name: "Chemistry Course Complete",              price: "4,200 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg",              imageAlt: "Chemistry course materials"},
+              id: "3",              name: "Chemistry Course Complete",              price: "4,200 сум",              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-business-workshop-geometric-facebook-post_23-2149406379.jpg?_wi=2",              imageAlt: "Chemistry course materials"},
             {
-              id: "4",              name: "Literature Essay Collection",              price: "2,000 сум",              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg",              imageAlt: "Literature essays"},
+              id: "4",              name: "Literature Essay Collection",              price: "2,000 сум",              imageSrc: "http://img.b2bpic.net/free-photo/technology-desk-concept-with-slate-bottom_23-2147731433.jpg?_wi=2",              imageAlt: "Literature essays"},
             {
-              id: "5",              name: "History Timeline Presentation",              price: "1,500 сум",              imageSrc: "http://img.b2bpic.net/free-vector/back-school-objects_23-2147501391.jpg",              imageAlt: "History timeline presentation"},
+              id: "5",              name: "History Timeline Presentation",              price: "1,500 сум",              imageSrc: "http://img.b2bpic.net/free-vector/back-school-objects_23-2147501391.jpg?_wi=2",              imageAlt: "History timeline presentation"},
             {
-              id: "6",              name: "Programming Fundamentals",              price: "5,000 сум",              imageSrc: "http://img.b2bpic.net/free-vector/online-education-infographics_1284-6999.jpg",              imageAlt: "Programming course"},
+              id: "6",              name: "Programming Fundamentals",              price: "5,000 сум",              imageSrc: "http://img.b2bpic.net/free-vector/online-education-infographics_1284-6999.jpg?_wi=2",              imageAlt: "Programming course"},
           ]}
           gridVariant="bento-grid"
           animationType="slide-up"
@@ -78,15 +78,15 @@ export default function MaterialsPage() {
             {
               id: 1,
               title: "Exam Preparation",              description:
-                "Comprehensive exam guides, practice tests, and sample papers. Get ready for your exams with proven study materials.",              imageSrc: "http://img.b2bpic.net/free-vector/back-school-objects_23-2147501391.jpg"},
+                "Comprehensive exam guides, practice tests, and sample papers. Get ready for your exams with proven study materials.",              imageSrc: "http://img.b2bpic.net/free-vector/back-school-objects_23-2147501391.jpg?_wi=3"},
             {
               id: 2,
               title: "Research Papers",              description:
-                "Academic research papers, theses, and scholarly articles across multiple disciplines for advanced study.",              imageSrc: "http://img.b2bpic.net/free-vector/set-back-school-cards-flat-style_23-2147847363.jpg"},
+                "Academic research papers, theses, and scholarly articles across multiple disciplines for advanced study.",              imageSrc: "http://img.b2bpic.net/free-vector/set-back-school-cards-flat-style_23-2147847363.jpg?_wi=2"},
             {
               id: 3,
               title: "Project Templates",              description:
-                "Ready-made project templates, case studies, and implementation guides for real-world learning applications.",              imageSrc: "http://img.b2bpic.net/free-vector/online-education-infographics_1284-6999.jpg"},
+                "Ready-made project templates, case studies, and implementation guides for real-world learning applications.",              imageSrc: "http://img.b2bpic.net/free-vector/online-education-infographics_1284-6999.jpg?_wi=3"},
           ]}
           animationType="blur-reveal"
           textboxLayout="default"
