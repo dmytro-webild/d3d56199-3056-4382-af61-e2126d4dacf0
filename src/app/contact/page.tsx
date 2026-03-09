@@ -16,8 +16,7 @@ export default function ContactPage() {
 
   const footerColumns = [
     {
-      title: "Platform",
-      items: [
+      title: "Platform",      items: [
         { label: "Home", href: "/" },
         { label: "Materials Library", href: "/materials" },
         { label: "Categories", href: "/categories" },
@@ -25,8 +24,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Account",
-      items: [
+      title: "Account",      items: [
         { label: "My Account", href: "/account" },
         { label: "My Downloads", href: "/account/downloads" },
         { label: "Purchases", href: "/account/purchases" },
@@ -34,8 +32,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About Us", href: "/about" },
         { label: "Contact", href: "/contact" },
         { label: "Blog", href: "/blog" },
@@ -43,8 +40,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Legal",
-      items: [
+      title: "Legal",      items: [
         { label: "Privacy Policy", href: "#" },
         { label: "Terms of Service", href: "#" },
         { label: "Cookie Policy", href: "#" },
@@ -83,7 +79,7 @@ export default function ContactPage() {
             { text: "Send Message", href: "#" },
             { text: "View FAQ", href: "#" },
           ]}
-          background={{ variant: "circleGradient" }}
+          background={{ variant: "plain" }}
           useInvertedBackground={false}
         />
       </div>
